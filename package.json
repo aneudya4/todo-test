@@ -22,6 +22,7 @@
     "live-server": "^1.2.1"
   },
   "overrides": {
-    "websocket-driver": "^0.8.0"
+    "websocket-driver": "^0.8.0",
+    "chokidar": "^3.6.0"
   }
 }
